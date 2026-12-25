@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2248" height="1006" viewBox="0 0 2248 1006"><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#627183"/></marker><marker id="red" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#B45555"/></marker></defs>
+<rect x="0" y="0" width="2248" height="1006" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<rect x="20" y="16" width="330" height="976" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="35" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">KLIENT / ROUTER</text>
+<rect x="345" y="16" width="1468" height="976" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="360" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">APLIKACJA NODE.JS</text>
+<rect x="1812" y="16" width="412" height="976" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="1827" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">ODPOWIEDŹ HTTP</text>
+<rect x="35" y="57" width="300" height="45" rx="7" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="47" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#512E85" text-anchor="start">REQ — endpoint</text>
+<rect x="357" y="57" width="330" height="45" rx="7" fill="#E6F1FF" stroke="#5087C5" stroke-width="1.6"/>
+<text x="369" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#194D83" text-anchor="start">Middleware</text>
+<rect x="709" y="57" width="535" height="45" rx="7" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="721" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#704714" text-anchor="start">Controller / logika</text>
+<rect x="1266" y="57" width="535" height="45" rx="7" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="1278" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#235D3E" text-anchor="start">Model → MongoDB → wynik</text>
+<rect x="1823" y="57" width="390" height="45" rx="7" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="1835" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#215E58" text-anchor="start">RES — widok lub błąd</text>
+<rect x="35" y="118" width="300" height="156" rx="10" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="49" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#512E85" text-anchor="start">GET /families</text>
+<text x="49" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Otwiera ekran rodziny.</text>
+<rect x="357" y="118" width="330" height="156" rx="10" fill="#E6F1FF" stroke="#5087C5" stroke-width="1.6"/>
+<text x="371" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#194D83" text-anchor="start">requireLogin()</text>
+<text x="371" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Po globalnym middleware:</text>
+<text x="371" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">req.session.userId → findById() →</text>
+<text x="371" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">req.user. Brak konta lub sesji → 302</text>
+<text x="371" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">/login; zły _token POST → 403.</text>
+<rect x="709" y="118" width="535" height="156" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="723" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">showFamilies()</text>
+<text x="723" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Sprawdza familyId. Jeśli użytkownik ma rodzinę, pobiera</text>
+<text x="723" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">członków; inaczej listę rodzin.</text>
+<rect x="1266" y="118" width="535" height="156" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="1280" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">findFamily() / listFamilies() / listMembers()</text>
+<text x="1280" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">families.findOne() lub find().sort().toArray();</text>
+<text x="1280" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">users.find({familyId}) z projekcją name.</text>
+<rect x="1823" y="118" width="390" height="156" rx="10" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="1837" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#215E58" text-anchor="start">200 — res.render()</text>
+<text x="1837" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">pages/families/index: lista rodzin albo</text>
+<text x="1837" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">własna rodzina.</text>
+<path d="M 335 196.0 L 357 196.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 687 196.0 L 709 196.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1244 196.0 L 1266 196.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1801 196.0 L 1823 196.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="35" y="290" width="300" height="156" rx="10" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="49" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#512E85" text-anchor="start">POST /families</text>
+<text x="49" y="345" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">name, password, _token.</text>
+<rect x="357" y="290" width="330" height="156" rx="10" fill="#E6F1FF" stroke="#5087C5" stroke-width="1.6"/>
+<text x="371" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#194D83" text-anchor="start">requireLogin()</text>
+<text x="371" y="345" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Po globalnym middleware:</text>
+<text x="371" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">req.session.userId → findById() →</text>
+<text x="371" y="387" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">req.user. Brak konta lub sesji → 302</text>
+<text x="371" y="408" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">/login; zły _token POST → 403.</text>
+<rect x="709" y="290" width="535" height="156" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="723" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">create()</text>
+<text x="723" y="345" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Sprawdza brak familyId i poprawność nazwy oraz hasła.</text>
+<text x="723" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">hashPassword() → sól i hash.</text>
+<rect x="1266" y="290" width="535" height="156" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="1280" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">createFamily() → joinFamily()</text>
+<text x="1280" y="345" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">families.insertOne() → insertedId; users.updateOne({_id,</text>
+<text x="1280" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">familyId:null}, {$set:{familyId}}). Dwa zapisy, nie transakcja</text>
+<text x="1280" y="387" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">atomowa.</text>
+<rect x="1823" y="290" width="390" height="156" rx="10" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="1837" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#215E58" text-anchor="start">303 → /families</text>
+<text x="1837" y="345" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">400: złe dane. 409: użytkownik już należy do</text>
+<text x="1837" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">rodziny lub drugi zapis nie dopasował konta.</text>
+<path d="M 335 368.0 L 357 368.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 687 368.0 L 709 368.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1244 368.0 L 1266 368.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1801 368.0 L 1823 368.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="35" y="462" width="300" height="156" rx="10" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="49" y="489" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#512E85" text-anchor="start">POST /families/join</text>
+<text x="49" y="517" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">familyId, password, _token.</text>
+<rect x="357" y="462" width="330" height="156" rx="10" fill="#E6F1FF" stroke="#5087C5" stroke-width="1.6"/>
+<text x="371" y="489" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#194D83" text-anchor="start">requireLogin()</text>
+<text x="371" y="517" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Po globalnym middleware:</text>
+<text x="371" y="538" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">req.session.userId → findById() →</text>
+<text x="371" y="559" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">req.user. Brak konta lub sesji → 302</text>
+<text x="371" y="580" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">/login; zły _token POST → 403.</text>
+<rect x="709" y="462" width="535" height="156" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="723" y="489" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">join()</text>
+<text x="723" y="517" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Sprawdza brak familyId; pobiera rodzinę i weryfikuje hasło</text>
+<text x="723" y="538" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">przez checkPassword(), bez odszyfrowywania.</text>
+<rect x="1266" y="462" width="535" height="156" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="1280" y="489" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">findFamily() → joinFamily()</text>
+<text x="1280" y="517" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">families.findOne({_id}); users.updateOne({_id, familyId:null},</text>
+<text x="1280" y="538" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">{$set:{familyId}}).</text>
+<rect x="1823" y="462" width="390" height="156" rx="10" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="1837" y="489" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#215E58" text-anchor="start">303 → /families</text>
+<text x="1837" y="517" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">403: rodzina nie istnieje lub złe hasło. 409:</text>
+<text x="1837" y="538" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">konto już przypisane.</text>
+<path d="M 335 540.0 L 357 540.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 687 540.0 L 709 540.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1244 540.0 L 1266 540.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1801 540.0 L 1823 540.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="35" y="634" width="300" height="156" rx="10" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="49" y="661" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#512E85" text-anchor="start">POST /families/leave</text>
+<text x="49" y="689" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Token i sesja aktualnego</text>
+<text x="49" y="710" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">użytkownika.</text>
+<rect x="357" y="634" width="330" height="156" rx="10" fill="#E6F1FF" stroke="#5087C5" stroke-width="1.6"/>
+<text x="371" y="661" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#194D83" text-anchor="start">requireLogin()</text>
+<text x="371" y="689" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Po globalnym middleware:</text>
+<text x="371" y="710" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">req.session.userId → findById() →</text>
+<text x="371" y="731" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">req.user. Brak konta lub sesji → 302</text>
+<text x="371" y="752" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">/login; zły _token POST → 403.</text>
+<rect x="709" y="634" width="535" height="156" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="723" y="661" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">leave()</text>
+<text x="723" y="689" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Ustawia familyId na null. Stare wydatki pozostają w bazie z</text>
+<text x="723" y="710" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">wcześniejszym familyId.</text>
+<rect x="1266" y="634" width="535" height="156" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="1280" y="661" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">updateUser()</text>
+<text x="1280" y="689" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">users.updateOne({_id}, {$set:{familyId:null}}).</text>
+<rect x="1823" y="634" width="390" height="156" rx="10" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="1837" y="661" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#215E58" text-anchor="start">303 → /families</text>
+<text x="1837" y="689" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">500: błąd zapisu.</text>
+<path d="M 335 712.0 L 357 712.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 687 712.0 L 709 712.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1244 712.0 L 1266 712.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1801 712.0 L 1823 712.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="357" y="826" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#344355" text-anchor="start">Użytkownik może należeć najwyżej do jednej rodziny. Nie ma ról, zaproszeń ani edycji cudzych wydatków. Hasła rodzin są przechowywane jako hash i sól.</text>
+<text x="357" y="871" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#8B3030" text-anchor="start">403: zły token; 302: brak sesji; 500: wyjątek w app.js.</text>
+<text x="35" y="979" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#46566A" text-anchor="start">Legenda</text>
+<rect x="135" y="964" width="19" height="19" rx="4" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="162" y="979" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#512E85" text-anchor="start">Endpoint</text>
+<rect x="255" y="964" width="19" height="19" rx="4" fill="#E6F1FF" stroke="#5087C5" stroke-width="1.6"/>
+<text x="282" y="979" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#194D83" text-anchor="start">Middleware</text>
+<rect x="395" y="964" width="19" height="19" rx="4" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="422" y="979" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#704714" text-anchor="start">Controller</text>
+<rect x="522" y="964" width="19" height="19" rx="4" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="549" y="979" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#235D3E" text-anchor="start">Model / DB</text>
+<rect x="657" y="964" width="19" height="19" rx="4" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="684" y="979" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#215E58" text-anchor="start">RES</text>
+<rect x="740" y="964" width="19" height="19" rx="4" fill="#FCE8E8" stroke="#C97B7B" stroke-width="1.6"/>
+<text x="767" y="979" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#8B3030" text-anchor="start">Błąd</text>
+</svg>

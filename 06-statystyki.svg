@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2248" height="490" viewBox="0 0 2248 490"><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#627183"/></marker><marker id="red" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#B45555"/></marker></defs>
+<rect x="0" y="0" width="2248" height="490" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<rect x="20" y="16" width="330" height="460" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="35" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">KLIENT / ROUTER</text>
+<rect x="345" y="16" width="1468" height="460" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="360" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">APLIKACJA NODE.JS</text>
+<rect x="1812" y="16" width="412" height="460" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="1827" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">ODPOWIEDŹ HTTP</text>
+<rect x="35" y="57" width="300" height="45" rx="7" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="47" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#512E85" text-anchor="start">REQ — endpoint</text>
+<rect x="357" y="57" width="330" height="45" rx="7" fill="#E6F1FF" stroke="#5087C5" stroke-width="1.6"/>
+<text x="369" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#194D83" text-anchor="start">Middleware</text>
+<rect x="709" y="57" width="535" height="45" rx="7" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="721" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#704714" text-anchor="start">Controller / logika</text>
+<rect x="1266" y="57" width="535" height="45" rx="7" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="1278" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#235D3E" text-anchor="start">Model → MongoDB → wynik</text>
+<rect x="1823" y="57" width="390" height="45" rx="7" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="1835" y="85" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#215E58" text-anchor="start">RES — widok lub błąd</text>
+<rect x="35" y="118" width="300" height="156" rx="10" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="49" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#512E85" text-anchor="start">GET /statistics</text>
+<text x="49" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">query.scope: own lub family.</text>
+<rect x="357" y="118" width="330" height="156" rx="10" fill="#E6F1FF" stroke="#5087C5" stroke-width="1.6"/>
+<text x="371" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#194D83" text-anchor="start">requireLogin()</text>
+<text x="371" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Po globalnym middleware:</text>
+<text x="371" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">req.session.userId → findById() →</text>
+<text x="371" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">req.user. Brak konta lub sesji → 302</text>
+<text x="371" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">/login; zły _token POST → 403.</text>
+<rect x="709" y="118" width="535" height="156" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="723" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">showStatistics() + getFilter()</text>
+<text x="723" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Odbiera req.user i query.scope. getFilter() tworzy filtr userId</text>
+<text x="723" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">lub familyId. Po zwrocie listy z modelu sumuje amountMinor</text>
+<text x="723" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">wg categoryId, oblicza total, getCategory(id).label i sortuje</text>
+<text x="723" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">malejąco. Brak rodziny przy family → 403.</text>
+<rect x="1266" y="118" width="535" height="156" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="1280" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">listTransactions(filter)</text>
+<text x="1280" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">transactions.find(filter).sort({transactionDate:-1,_id:-1}).toArra</text>
+<text x="1280" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">y(). Zwraca listę dokumentów.</text>
+<rect x="1823" y="118" width="390" height="156" rx="10" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="1837" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#215E58" text-anchor="start">200 — res.render()</text>
+<text x="1837" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">pages/statistics/index: rows, total,</text>
+<text x="1837" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">viewScope, user. 403: brak rodziny; 500:</text>
+<text x="1837" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">wyjątek.</text>
+<path d="M 335 196.0 L 357 196.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 687 196.0 L 709 196.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1244 196.0 L 1266 196.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1801 196.0 L 1823 196.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="357" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#344355" text-anchor="start">Statystyki są obliczane w Node.js po odczycie bazy. EJS dzieli grosze przez 100, aby podać złote. Nie ma zapisu podsumowań w MongoDB ani eksportu CSV.</text>
+<text x="357" y="355" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#8B3030" text-anchor="start">302: brak sesji; 403: niedostępny zakres family; 500: wyjątek.</text>
+<text x="35" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#46566A" text-anchor="start">Legenda</text>
+<rect x="135" y="448" width="19" height="19" rx="4" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="162" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#512E85" text-anchor="start">Endpoint</text>
+<rect x="255" y="448" width="19" height="19" rx="4" fill="#E6F1FF" stroke="#5087C5" stroke-width="1.6"/>
+<text x="282" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#194D83" text-anchor="start">Middleware</text>
+<rect x="395" y="448" width="19" height="19" rx="4" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="422" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#704714" text-anchor="start">Controller</text>
+<rect x="522" y="448" width="19" height="19" rx="4" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="549" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#235D3E" text-anchor="start">Model / DB</text>
+<rect x="657" y="448" width="19" height="19" rx="4" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="684" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#215E58" text-anchor="start">RES</text>
+<rect x="740" y="448" width="19" height="19" rx="4" fill="#FCE8E8" stroke="#C97B7B" stroke-width="1.6"/>
+<text x="767" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#8B3030" text-anchor="start">Błąd</text>
+</svg>

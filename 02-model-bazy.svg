@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="955" viewBox="0 0 1780 955"><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#627183"/></marker><marker id="red" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#B45555"/></marker></defs>
+<rect x="0" y="0" width="1780" height="955" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<rect x="25" y="25" width="1730" height="791" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="40" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">DOCKER HOST / MongoDB — baza nossemir</text>
+<rect x="44" y="75" width="538" height="54" rx="8" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="59" y="109" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#235D3E" text-anchor="start">users</text>
+<rect x="44" y="137" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="54" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">_id</text>
+<text x="311" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">ObjectId</text>
+<text x="572" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="54" y="179" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Identyfikator konta</text>
+<rect x="44" y="193" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="54" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">name</text>
+<text x="311" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String</text>
+<text x="572" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="54" y="235" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Imię użytkownika</text>
+<rect x="44" y="249" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="54" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">email</text>
+<text x="311" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String</text>
+<text x="572" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="54" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Logowanie, unikalny indeks</text>
+<rect x="44" y="305" width="538" height="53" rx="5" fill="#FFF0CF" stroke="#C59B45" stroke-width="1.0"/>
+<text x="54" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">passwordHash</text>
+<text x="311" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String</text>
+<text x="572" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#704714" text-anchor="end">HASH</text>
+<text x="54" y="347" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">scrypt, wynik 64 bajty w hex</text>
+<rect x="44" y="361" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="54" y="381" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">passwordSalt</text>
+<text x="311" y="381" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String</text>
+<text x="572" y="381" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="54" y="403" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Losowe 16 bajtów w hex</text>
+<rect x="44" y="417" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="54" y="437" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">familyId</text>
+<text x="311" y="437" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">ObjectId / null</text>
+<text x="572" y="437" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="54" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Aktualna rodzina lub brak</text>
+<rect x="44" y="473" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="54" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">createdAt</text>
+<text x="311" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Date</text>
+<text x="572" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="54" y="515" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Czas utworzenia</text>
+<rect x="621" y="75" width="538" height="54" rx="8" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="636" y="109" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#235D3E" text-anchor="start">families</text>
+<rect x="621" y="137" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="631" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">_id</text>
+<text x="888" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">ObjectId</text>
+<text x="1149" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="631" y="179" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Identyfikator rodziny</text>
+<rect x="621" y="193" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="631" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">name</text>
+<text x="888" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String</text>
+<text x="1149" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="631" y="235" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Nazwa rodziny</text>
+<rect x="621" y="249" width="538" height="53" rx="5" fill="#FFF0CF" stroke="#C59B45" stroke-width="1.0"/>
+<text x="631" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">passwordHash</text>
+<text x="888" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String</text>
+<text x="1149" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#704714" text-anchor="end">HASH</text>
+<text x="631" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">scrypt, wynik w hex</text>
+<rect x="621" y="305" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="631" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">passwordSalt</text>
+<text x="888" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String</text>
+<text x="1149" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="631" y="347" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Losowa sól w hex</text>
+<rect x="621" y="361" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="631" y="381" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">createdAt</text>
+<text x="888" y="381" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Date</text>
+<text x="1149" y="381" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="631" y="403" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Czas utworzenia</text>
+<rect x="1198" y="75" width="538" height="54" rx="8" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="1213" y="109" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#235D3E" text-anchor="start">transactions</text>
+<rect x="1198" y="137" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="1208" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">_id</text>
+<text x="1465" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">ObjectId</text>
+<text x="1726" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="1208" y="179" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Identyfikator wydatku</text>
+<rect x="1198" y="193" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="1208" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">userId</text>
+<text x="1465" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">ObjectId</text>
+<text x="1726" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="1208" y="235" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Autor wydatku</text>
+<rect x="1198" y="249" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="1208" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">familyId</text>
+<text x="1465" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">ObjectId / null</text>
+<text x="1726" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="1208" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Rodzina z chwili dodania</text>
+<rect x="1198" y="305" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="1208" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">name</text>
+<text x="1465" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String</text>
+<text x="1726" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="1208" y="347" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Nazwa wydatku</text>
+<rect x="1198" y="361" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="1208" y="381" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">amountMinor</text>
+<text x="1465" y="381" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Number</text>
+<text x="1726" y="381" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="1208" y="403" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Kwota w groszach (liczba całkowita)</text>
+<rect x="1198" y="417" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="1208" y="437" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">categoryId</text>
+<text x="1465" y="437" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String</text>
+<text x="1726" y="437" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="1208" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Id kategorii z constants/categories.js</text>
+<rect x="1198" y="473" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="1208" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">transactionDate</text>
+<text x="1465" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Date</text>
+<text x="1726" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="1208" y="515" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Data wydatku</text>
+<rect x="1198" y="529" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="1208" y="549" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">createdAt</text>
+<text x="1465" y="549" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Date</text>
+<text x="1726" y="549" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="1208" y="571" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Czas utworzenia</text>
+<rect x="1198" y="585" width="538" height="53" rx="5" fill="#EDE6FF" stroke="#9574C7" stroke-width="1.0"/>
+<text x="1208" y="605" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">descriptionCiphertext</text>
+<text x="1465" y="605" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String / null</text>
+<text x="1726" y="605" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#533084" text-anchor="end">ENC</text>
+<text x="1208" y="627" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Zaszyfrowany opis w hex</text>
+<rect x="1198" y="641" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="1208" y="661" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">descriptionIv</text>
+<text x="1465" y="661" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String / null</text>
+<text x="1726" y="661" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="1208" y="683" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Losowy IV (12 bajtów), metadane</text>
+<rect x="1198" y="697" width="538" height="53" rx="5" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.0"/>
+<text x="1208" y="717" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#233246" text-anchor="start">descriptionTag</text>
+<text x="1465" y="717" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">String / null</text>
+<text x="1726" y="717" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#354352" text-anchor="end">JAWNE</text>
+<text x="1208" y="739" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">Tag uwierzytelniający GCM, metadane</text>
+<rect x="44" y="553" width="538" height="122" rx="10" fill="#F6F7F9" stroke="#A6AFB8" stroke-width="1.6"/>
+<text x="58" y="580" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#354352" text-anchor="start">Relacje</text>
+<text x="58" y="608" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">users.familyId → families._id (0 lub 1 rodzina na konto).</text>
+<text x="58" y="629" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Rodzina ma 0..N członków.</text>
+<rect x="621" y="440" width="538" height="170" rx="10" fill="#F6F7F9" stroke="#A6AFB8" stroke-width="1.6"/>
+<text x="635" y="467" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#354352" text-anchor="start">Relacje wydatków</text>
+<text x="635" y="495" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">transactions.userId → users._id (1 autor; użytkownik ma 0..N</text>
+<text x="635" y="516" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">wydatków). transactions.familyId → families._id (opcjonalna</text>
+<text x="635" y="537" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">rodzina; 0..N wydatków). Po opuszczeniu rodziny wcześniejsze</text>
+<text x="635" y="558" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">wpisy zachowują familyId.</text>
+<rect x="621" y="627" width="538" height="142" rx="10" fill="#F6F7F9" stroke="#A6AFB8" stroke-width="1.6"/>
+<text x="635" y="654" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#354352" text-anchor="start">Indeksy</text>
+<text x="635" y="682" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">users.email (unique), users.familyId; transactions.userId +</text>
+<text x="635" y="703" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">transactionDate; transactions.familyId + transactionDate.</text>
+<text x="635" y="724" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Kategorie są stałą w JS, nie kolekcją.</text>
+<text x="42" y="851" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#46566A" text-anchor="start">Legenda</text>
+<rect x="142" y="836" width="19" height="19" rx="4" fill="#FFF0CF" stroke="#C59B45" stroke-width="1.6"/>
+<text x="169" y="851" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#704714" text-anchor="start">HASH — skrót jednokierunkowy</text>
+<rect x="432" y="836" width="19" height="19" rx="4" fill="#EDE6FF" stroke="#9574C7" stroke-width="1.6"/>
+<text x="459" y="851" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#533084" text-anchor="start">ENC — szyfrowanie odwracalne</text>
+<rect x="722" y="836" width="19" height="19" rx="4" fill="#F1F4F6" stroke="#B1BAC3" stroke-width="1.6"/>
+<text x="749" y="851" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#354352" text-anchor="start">JAWNE — bez szyfrowania pola</text>
+<text x="42" y="890" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#344355" text-anchor="start">Sól, IV i tag nie są hasłami ani kluczami. Email, imię i dane finansowe są prywatne mimo jawnego zapisu w tej szkolnej wersji; dostęp ograniczają sesja i filtry. Wyciek bazy ujawniłby te pola.</text>
+<text x="42" y="913" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#344355" text-anchor="start">.env zawiera ENCRYPTION_KEY i SESSION_SECRET. Nie stosujemy PEPPER ani osobnego hasła DB w konfiguracji lokalnej.</text>
+</svg>

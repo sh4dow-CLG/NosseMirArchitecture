@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="985" viewBox="0 0 1900 985"><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#627183"/></marker><marker id="red" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#B45555"/></marker></defs>
+<rect x="0" y="0" width="1900" height="985" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<rect x="22" y="20" width="1856" height="235" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="37" y="45" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">KONFIGURACJA / app.js</text>
+<rect x="43" y="70" width="410" height="155" rx="10" fill="#F1E8FA" stroke="#9A6BC6" stroke-width="1.6"/>
+<text x="57" y="97" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#5E347B" text-anchor="start">.env</text>
+<text x="57" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">PORT, MONGODB_URI, DB_NAME,</text>
+<text x="57" y="146" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">SESSION_SECRET, ENCRYPTION_KEY. .gitignore</text>
+<text x="57" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">wyklucza .env.</text>
+<rect x="482" y="70" width="385" height="155" rx="10" fill="#F1E8FA" stroke="#9A6BC6" stroke-width="1.6"/>
+<text x="496" y="97" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#5E347B" text-anchor="start">dotenv.config()</text>
+<text x="496" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Ładuje zmienne przy starcie do process.env.</text>
+<text x="496" y="146" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Sekrety nie są w repo ani obrazie.</text>
+<rect x="896" y="70" width="410" height="155" rx="10" fill="#F1E8FA" stroke="#9A6BC6" stroke-width="1.6"/>
+<text x="910" y="97" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#5E347B" text-anchor="start">process.env</text>
+<text x="910" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">SESSION_SECRET → express-session;</text>
+<text x="910" y="146" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">ENCRYPTION_KEY → getKey(); MONGODB_URI i</text>
+<text x="910" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">DB_NAME → connect().</text>
+<rect x="1335" y="70" width="522" height="155" rx="10" fill="#F4F6F8" stroke="#607184" stroke-width="1.6"/>
+<text x="1349" y="97" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#263849" text-anchor="start">start()</text>
+<text x="1349" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Sprawdza sekret i klucz, łączy MongoDB, dopiero potem</text>
+<text x="1349" y="146" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">app.listen(). Błąd startu kończy proces. PEPPER nie jest</text>
+<text x="1349" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">używany; lokalne DB bez loginu.</text>
+<path d="M 453 147.5 L 482 147.5" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 867 147.5 L 896 147.5" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1306 147.5 L 1335 147.5" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="22" y="275" width="1856" height="274" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="37" y="300" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">HASH — crypto/hash.js</text>
+<rect x="43" y="325" width="370" height="180" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="57" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">Hasło + sól</text>
+<text x="57" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">register(), familyController.create(),</text>
+<text x="57" y="401" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">changePassword().</text>
+<text x="57" y="422" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">crypto.randomBytes(16) generuje osobną</text>
+<text x="57" y="443" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">sól.</text>
+<rect x="444" y="325" width="430" height="180" rx="10" fill="#FFF0CF" stroke="#C59B45" stroke-width="1.6"/>
+<text x="458" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">hashPassword()</text>
+<text x="458" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">scrypt(password, salt, 64, options). N=32768,</text>
+<text x="458" y="401" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">r=8, p=3. Zwraca passwordSalt i passwordHash;</text>
+<text x="458" y="422" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">nie ma odszyfrowania.</text>
+<rect x="905" y="325" width="432" height="180" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="919" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">users / families</text>
+<text x="919" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">passwordHash [HASH]</text>
+<text x="919" y="401" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">passwordSalt [JAWNE, metadane]</text>
+<text x="919" y="422" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">W bazie nie ma oryginalnego hasła.</text>
+<rect x="1368" y="325" width="489" height="180" rx="10" fill="#FFF0CF" stroke="#C59B45" stroke-width="1.6"/>
+<text x="1382" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">checkPassword()</text>
+<text x="1382" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">login(), join(), editProfile(), changePassword(): scrypt z</text>
+<text x="1382" y="401" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">zapisaną solą, porównanie timingSafeEqual(). Wynik true</text>
+<text x="1382" y="422" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">lub false.</text>
+<path d="M 413 415.0 L 444 415.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 874 415.0 L 905 415.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1337 415.0 L 1368 415.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="22" y="572" width="1856" height="280" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="37" y="597" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">ENC — crypto/encrypt.js</text>
+<rect x="43" y="621" width="370" height="185" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="57" y="648" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">Opis wydatku</text>
+<text x="57" y="676" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">transactionController.add() lub edit()</text>
+<text x="57" y="697" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">przekazuje opis do encrypt(). Pusty opis</text>
+<text x="57" y="718" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">daje trzy pola null.</text>
+<rect x="444" y="621" width="430" height="185" rx="10" fill="#EDE6FF" stroke="#9574C7" stroke-width="1.6"/>
+<text x="458" y="648" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#533084" text-anchor="start">encrypt()</text>
+<text x="458" y="676" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">AES-256-GCM; getKey() odczytuje</text>
+<text x="458" y="697" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">ENCRYPTION_KEY; randomBytes(12) tworzy IV.</text>
+<text x="458" y="718" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Zwraca ciphertext, iv, tag w hex.</text>
+<rect x="905" y="621" width="432" height="185" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="919" y="648" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">transactions</text>
+<text x="919" y="676" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">descriptionCiphertext [ENC]</text>
+<text x="919" y="697" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">descriptionIv i descriptionTag [JAWNE, metadane].</text>
+<text x="919" y="718" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Zapis przez insertOne / updateOne.</text>
+<rect x="1368" y="621" width="489" height="185" rx="10" fill="#EDE6FF" stroke="#9574C7" stroke-width="1.6"/>
+<text x="1382" y="648" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#533084" text-anchor="start">decrypt()</text>
+<text x="1382" y="676" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">showTransactions() / showEdit() → getKey(),</text>
+<text x="1382" y="697" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">createDecipheriv(), setAuthTag(). Po poprawnej</text>
+<text x="1382" y="718" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">weryfikacji zwraca tekst do widoku EJS.</text>
+<path d="M 413 713.5 L 444 713.5" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 874 713.5 L 905 713.5" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1337 713.5 L 1368 713.5" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="42" y="896" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#46566A" text-anchor="start">Legenda</text>
+<rect x="142" y="881" width="19" height="19" rx="4" fill="#F1E8FA" stroke="#9A6BC6" stroke-width="1.6"/>
+<text x="169" y="896" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#5E347B" text-anchor="start">Konfiguracja</text>
+<rect x="289" y="881" width="19" height="19" rx="4" fill="#FFF0CF" stroke="#C59B45" stroke-width="1.6"/>
+<text x="316" y="896" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#704714" text-anchor="start">HASH</text>
+<rect x="385" y="881" width="19" height="19" rx="4" fill="#EDE6FF" stroke="#9574C7" stroke-width="1.6"/>
+<text x="412" y="896" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#533084" text-anchor="start">ENC</text>
+<rect x="470" y="881" width="19" height="19" rx="4" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="497" y="896" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#235D3E" text-anchor="start">MongoDB</text>
+<rect x="596" y="881" width="19" height="19" rx="4" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="623" y="896" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#704714" text-anchor="start">Controller</text>
+<text x="42" y="930" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#344355" text-anchor="start">SESSION_SECRET podpisuje cookie sesji (nie szyfruje treści cookie). HTTP lokalnie nie szyfruje transmisji; aplikacja nie jest przewidziana do wystawienia w internecie w tej formie. Zmiana ENCRYPTION_KEY uniemożliwi</text>
+<text x="42" y="952" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#344355" text-anchor="start">odszyfrowanie dotychczasowych opisów.</text>
+</svg>

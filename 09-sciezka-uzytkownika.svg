@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="840" viewBox="0 0 1840 840"><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#627183"/></marker><marker id="red" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#B45555"/></marker></defs>
+<rect x="0" y="0" width="1840" height="840" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<rect x="20" y="20" width="1800" height="730" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="35" y="45" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">PRZEJŚCIE UŻYTKOWNIKA</text>
+<rect x="45" y="300" width="250" height="124" rx="10" fill="#F4F6F8" stroke="#607184" stroke-width="1.6"/>
+<text x="59" y="327" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#263849" text-anchor="start">Wejście na /</text>
+<text x="59" y="355" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">requireLogin(): jeśli brak</text>
+<text x="59" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">sesji, przekierowanie na</text>
+<text x="59" y="397" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">/login.</text>
+<rect x="340" y="105" width="300" height="130" rx="10" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="354" y="132" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#512E85" text-anchor="start">Rejestracja</text>
+<text x="354" y="160" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">GET /register → formularz; POST</text>
+<text x="354" y="181" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">/register → konto → /login.</text>
+<rect x="340" y="300" width="300" height="124" rx="10" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="354" y="327" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#512E85" text-anchor="start">Logowanie</text>
+<text x="354" y="355" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">GET /login → formularz; POST</text>
+<text x="354" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">/login → weryfikacja i sesja.</text>
+<rect x="685" y="300" width="325" height="124" rx="10" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="699" y="327" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#215E58" text-anchor="start">Moje wydatki</text>
+<text x="699" y="355" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">GET / lub /transactions. Lista</text>
+<text x="699" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">własnych wydatków, dodawanie.</text>
+<path d="M 295 362.0 L 340 362.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 640 362.0 L 685 362.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 490 300 L 490 235" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<text x="502" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#233246" text-anchor="start">brak konta</text>
+<path d="M 625 235 L 665 235 L 665 302 L 640 302" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="1070" y="67" width="350" height="120" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="1084" y="94" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">Historia własna</text>
+<text x="1084" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Dodaj, edytuj, usuń tylko własne wpisy.</text>
+<rect x="1070" y="207" width="350" height="120" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="1084" y="234" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">Rodzina</text>
+<text x="1084" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Utwórz lub wybierz rodzinę i wpisz</text>
+<text x="1084" y="283" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">hasło; jedna rodzina.</text>
+<rect x="1070" y="347" width="350" height="120" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="1084" y="374" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">Historia rodziny</text>
+<text x="1084" y="402" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Podgląd wydatków aktualnej rodziny.</text>
+<text x="1084" y="423" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Brak edycji cudzych.</text>
+<rect x="1070" y="487" width="350" height="120" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="1084" y="514" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">Statystyki</text>
+<text x="1084" y="542" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Sumy własne lub rodzinne według</text>
+<text x="1084" y="563" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">kategorii.</text>
+<rect x="1070" y="627" width="350" height="100" rx="10" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="1084" y="654" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#704714" text-anchor="start">Profil</text>
+<text x="1084" y="682" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Zmiana danych i hasła.</text>
+<path d="M 1010 362 L 1040 362 L 1040 127.0 L 1070 127.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1010 362 L 1040 362 L 1040 267.0 L 1070 267.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1010 362 L 1040 362 L 1040 407.0 L 1070 407.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1010 362 L 1040 362 L 1040 547.0 L 1070 547.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1010 362 L 1040 362 L 1040 677.0 L 1070 677.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1420 267 L 1445 267 L 1445 407 L 1420 407" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="1485" y="300" width="310" height="124" rx="10" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="1499" y="327" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#215E58" text-anchor="start">Wylogowanie</text>
+<text x="1499" y="355" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">POST /logout → usuwa sesję i</text>
+<text x="1499" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">cookie → /login.</text>
+<path d="M 170 424 L 170 454 L 847 454 L 847 424" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<text x="510" y="447" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#233246" text-anchor="middle">już zalogowany</text>
+<path d="M 1010 424 L 1010 765 L 1640 765 L 1640 424" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<text x="50" y="793" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#344355" text-anchor="start">Wylogowanie dostępne z nagłówka na każdej chronionej stronie. Przy braku sesji następuje przekierowanie na logowanie.</text>
+<text x="42" y="830" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#46566A" text-anchor="start">Legenda</text>
+<rect x="142" y="815" width="19" height="19" rx="4" fill="#F4F6F8" stroke="#607184" stroke-width="1.6"/>
+<text x="169" y="830" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#263849" text-anchor="start">Wejście</text>
+<rect x="252" y="815" width="19" height="19" rx="4" fill="#F2EAFE" stroke="#9164C9" stroke-width="1.6"/>
+<text x="279" y="830" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#512E85" text-anchor="start">Logowanie / rejestracja</text>
+<rect x="480" y="815" width="19" height="19" rx="4" fill="#FFF1D8" stroke="#C59B45" stroke-width="1.6"/>
+<text x="507" y="830" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#704714" text-anchor="start">Funkcje</text>
+<rect x="591" y="815" width="19" height="19" rx="4" fill="#E6F4F2" stroke="#4B938D" stroke-width="1.6"/>
+<text x="618" y="830" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#215E58" text-anchor="start">Zalogowany użytkownik / wyjście</text>
+</svg>

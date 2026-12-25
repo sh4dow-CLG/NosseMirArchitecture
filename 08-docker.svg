@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="850" viewBox="0 0 1720 850"><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#627183"/></marker><marker id="red" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4.5L0 9Z" fill="#B45555"/></marker></defs>
+<rect x="0" y="0" width="1720" height="850" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<rect x="22" y="22" width="1676" height="660" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="37" y="47" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">KOMPUTER / Docker Desktop</text>
+<rect x="40" y="75" width="775" height="527" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="55" y="100" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">HOST — Node.js i Compass</text>
+<rect x="849" y="75" width="825" height="527" rx="12" fill="#FAFBFC" stroke="#B6C2CB" stroke-width="1.8"/>
+<text x="864" y="100" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#46566A" text-anchor="start">DOCKER HOST</text>
+<rect x="61" y="126" width="340" height="185" rx="10" fill="#F4F6F8" stroke="#607184" stroke-width="1.6"/>
+<text x="75" y="153" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#263849" text-anchor="start">Przeglądarka</text>
+<text x="75" y="181" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">HTTP lokalnie: http://localhost:3000.</text>
+<text x="75" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Formularze i widoki EJS. Cookie sesji</text>
+<text x="75" y="223" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">connect.sid.</text>
+<rect x="432" y="126" width="361" height="185" rx="10" fill="#F4F6F8" stroke="#607184" stroke-width="1.6"/>
+<text x="446" y="153" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#263849" text-anchor="start">Node.js: app.js</text>
+<text x="446" y="181" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">app.listen(3000, 127.0.0.1). connect()</text>
+<text x="446" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">przez mongodb driver:</text>
+<text x="446" y="223" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">mongodb://127.0.0.1:27017.</text>
+<path d="M 401 218.5 L 432 218.5" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="870" y="125" width="780" height="184" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="884" y="152" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">Mapowanie portów</text>
+<text x="884" y="180" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">127.0.0.1:27017:27017 — port hosta 27017 przekazuje ruch do portu 27017 wewnątrz</text>
+<text x="884" y="201" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">kontenera MongoDB. Docker może być uruchomiony przez compose.yaml lub ręcznie z tym</text>
+<text x="884" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">samym mapowaniem.</text>
+<path d="M 793 218.5 L 870 217.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="870" y="344" width="360" height="196" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="884" y="371" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">Kontener mongodb</text>
+<text x="884" y="399" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Obraz mongo:8; serwer mongod</text>
+<text x="884" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">nasłuchuje na 27017. Baza nossemir,</text>
+<text x="884" y="441" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">users, families, transactions.</text>
+<rect x="1271" y="344" width="379" height="196" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="1285" y="371" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">Wolumen mongo-data</text>
+<text x="1285" y="399" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Montowanie do /data/db. Dane trwają po</text>
+<text x="1285" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">zatrzymaniu lub ponownym utworzeniu</text>
+<text x="1285" y="441" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">kontenera, dopóki wolumen nie zostanie</text>
+<text x="1285" y="462" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">usunięty.</text>
+<path d="M 1050 309 L 1050 344" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1230 442.0 L 1271 442.0" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="61" y="375" width="340" height="164" rx="10" fill="#F4F6F8" stroke="#607184" stroke-width="1.6"/>
+<text x="75" y="402" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#263849" text-anchor="start">MongoDB Compass</text>
+<text x="75" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Łączy się z</text>
+<text x="75" y="451" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">mongodb://127.0.0.1:27017.</text>
+<text x="75" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">Narzędzie do podglądu bazy; nie</text>
+<text x="75" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">uczestniczy w obsłudze żądania HTTP.</text>
+<path d="M 231 539 L 231 567 L 830 567 L 830 216 L 870 216" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="432" y="375" width="361" height="164" rx="10" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="446" y="402" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#235D3E" text-anchor="start">database.js</text>
+<text x="446" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">connect() → MongoClient.connect(),</text>
+<text x="446" y="451" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">client.db(DB_NAME), createIndex().</text>
+<text x="446" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#28394A" text-anchor="start">getDb() zwraca połączenie do modeli.</text>
+<path d="M 612 311 L 612 375" fill="none" stroke="#627183" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="40" y="723" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#46566A" text-anchor="start">Legenda</text>
+<rect x="140" y="708" width="19" height="19" rx="4" fill="#F4F6F8" stroke="#607184" stroke-width="1.6"/>
+<text x="167" y="723" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#263849" text-anchor="start">Klient / narzędzie</text>
+<rect x="324" y="708" width="19" height="19" rx="4" fill="#F4F6F8" stroke="#607184" stroke-width="1.6"/>
+<text x="351" y="723" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#263849" text-anchor="start">Node.js na hoście</text>
+<rect x="510" y="708" width="19" height="19" rx="4" fill="#E4F4E9" stroke="#4E9B71" stroke-width="1.6"/>
+<text x="537" y="723" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#235D3E" text-anchor="start">Sieć / baza / wolumen</text>
+<text x="40" y="757" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#344355" text-anchor="start">Konfiguracja zgodna z dostarczonym compose.yaml. Przy ręcznie utworzonym kontenerze należy potwierdzić jego nazwę i obecność wolumenu w Docker Desktop. Wersja lokalna nie ustawia</text>
+<text x="40" y="780" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#344355" text-anchor="start">loginu ani hasła MongoDB; port jest ograniczony do loopback. Nie wystawiać DB publicznie.</text>
+</svg>
